@@ -128,9 +128,9 @@ quên. Bảng dưới đây tóm tắt giá trị hiện tại và việc cần 
 | `robots` | `index.html`, `uk/index.html`, `en/index.html` | `noindex, nofollow` | **Bắt buộc bỏ** khi đưa lên domain chính, nếu không Google sẽ không index web |
 | `canonical` | 3 khung trang | `https://beautyportcascais.com/` (+ `/uk/`, `/en/`) (đã sửa 05/11/2026) | Đã đặt đúng domain chính. Nhân bản sang domain khác thì đổi sang domain mới |
 | `og:url` | 3 khung trang | `https://beautyportcascais.com/` (+ `/uk/`, `/en/`) (đã sửa 05/11/2026) | Đổi cùng với `canonical` |
-| Google Ads `gtag` | 3 khung trang | `AW-18306026037` | Giữ nguyên nếu vẫn chạy Ads cho salon này; đổi sang mã tài khoản Ads mới nếu đổi tài khoản |
+| Google Ads `gtag` | 3 khung trang | `AW-18529334201` | Giữ nguyên nếu vẫn chạy Ads cho salon này; đổi sang mã tài khoản Ads mới nếu đổi tài khoản |
 | Cloudflare Insights beacon | 3 khung trang | token `feaf43d132af4a53b01e6fa3b353b29c` | Đổi token nếu đổi tài khoản Cloudflare; xóa cũng được, web vẫn chạy |
-| Chuyển đổi Ads `send_to` | `js/main.js` | `AW-18306026037/ftDqCPqBofBcELWU_5hE` | Đổi **cả chuỗi** (mã tài khoản + mã hành động) khi sang tài khoản Ads khác; chỉ đổi đúng dòng `send_to`, các dòng `event_category`, `event_label`, `event_callback`, `event_timeout` giữ nguyên. File này dùng chung cho cả 3 ngôn ngữ nên đổi 1 lần là đủ |
+| Chuyển đổi Ads `send_to` | `js/main.js` | `AW-18529334201/DpdaCJnVy7cdELnnvINF` | Đổi **cả chuỗi** (mã tài khoản + mã hành động) khi sang tài khoản Ads khác; chỉ đổi đúng dòng `send_to`, các dòng `event_category`, `event_label`, `event_callback`, `event_timeout` giữ nguyên. File này dùng chung cho cả 3 ngôn ngữ nên đổi 1 lần là đủ |
 | Tên salon, số điện thoại, địa chỉ, link liên hệ, logo, ảnh | Các partial `contact.html`, `visit.html`, `team.html` (3 ngôn ngữ) | Thông tin của Beauty Port Cascais | Chỉ đổi khi nhân bản cho một salon khác, không phải khi chỉ đổi domain |
 
 Lưu ý khi nhân bản cho salon khác: đừng để 2 domain chạy cùng 1 nội dung mà cả

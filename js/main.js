@@ -30,7 +30,9 @@ window.setTimeout(navigate, 800);
 }
 window.gtag("event", "conversion", {
 // KHI NHÂN BẢN: mã chuyển đổi Google Ads, đổi cùng với mã gtag trong index.html khi sang tài khoản Ads khác.
-send_to: "AW-18306026037/ftDqCPqBofBcELWU_5hE",
+send_to: "AW-18529334201/DpdaCJnVy7cdELnnvINF",
+value: 1.0,
+currency: "EUR",
 event_category: "contact",
 event_label: channel,
 event_callback: navigate,
