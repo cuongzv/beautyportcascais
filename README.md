@@ -78,7 +78,7 @@ Thông tin liên hệ hiện tại (để đối chiếu khi sửa):
 
 - WhatsApp / Điện thoại: +351 937 250 520 (`https://wa.me/351937250520`)
 - Instagram: @beautyport.cascais
-- Telegram: @alyona_filonenko
+- Telegram: @beauty_port
 - Google Maps: `https://maps.app.goo.gl/1NHgSxnDMhKRUUwT9?g_st=ic`
 - Địa chỉ: Rua Frederico Arouca 41 A, Cascais
 - Giờ mở cửa: Thứ 2 – Thứ 7: 08:00–21:00, Chủ nhật: theo lịch hẹn
